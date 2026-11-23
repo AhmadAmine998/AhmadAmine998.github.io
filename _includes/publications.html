@@ -1,0 +1,26 @@
+<section id="publications" class="band-surface" aria-labelledby="publications-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="label">Publications</span><h2 id="publications-heading">Papers and preprints</h2><p class="lead">* Equal contribution.</p></div>
+      <a class="more-link" href="{{ site.google_scholar }}"><svg class="icon"><use href="#icon-google-scholar"/></svg>Google Scholar</a>
+    </div>
+    {% assign all_papers = site.data.publications.main | concat: site.data.publications.workshops %}
+    {% assign years = all_papers | group_by: 'year' | sort: 'name' | reverse %}
+    {% for year in years %}
+    <div class="pub-year">
+      <h3>{{ year.name }}</h3>
+      <div class="pub-list">
+        {% for paper in year.items %}
+        <article class="pub" id="{{ paper.id }}">
+          <p class="title"><a href="{{ paper.url }}">{{ paper.title | escape }}</a></p>
+          <p class="authors small">{{ paper.authors }}</p>
+          <p class="venue meta">{{ paper.venue | escape }}, {{ paper.year }}.</p>
+          <span class="venue-tag">{{ paper.venue_short }} {{ paper.year }}{% if paper.status %} · {{ paper.status }}{% endif %}</span>
+          <div class="pub-links">{% if paper.pdf %}<a href="{{ paper.pdf }}"><svg class="icon"><use href="#icon-arxiv"/></svg>arXiv</a>{% endif %}<a href="{{ paper.url }}"><svg class="icon"><use href="#icon-link"/></svg>Paper</a>{% if paper.code %}<a href="{{ paper.code }}"><svg class="icon"><use href="#icon-github"/></svg>Code</a>{% endif %}{% if paper.bibtex %}<a href="{{ paper.bibtex | relative_url }}" download>BibTeX</a>{% endif %}</div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>

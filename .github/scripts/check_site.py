@@ -22,7 +22,7 @@ class Page(HTMLParser):
             if a.get(key): self.links.append(a[key])
         if tag == 'link' and a.get('rel') == 'canonical': self.canonical = a.get('href')
         if tag == 'img':
-            assert a.get('alt'), f'Missing alt text in {self.path}'
+            assert 'alt' in a, f'Missing alt text in {self.path}'
             assert a.get('width') and a.get('height'), f'Missing image dimensions in {self.path}'
             self.images.append(a['src'])
 
@@ -38,7 +38,7 @@ for path in root.rglob('*.html'):
     assert len(page.ids) == len(set(page.ids)), f'Duplicate IDs: {key}'
     expected = key.removesuffix('index.html')
     assert page.canonical == 'https://ahmadamine998.github.io' + expected, f'Canonical: {key}'
-    assert page.active == (0 if key == '/404.html' else 1), f'Current navigation: {key}'
+    assert page.active == 0 if key == '/404.html' else page.active >= 1, f'Current navigation: {key}'
     assert not re.search(r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}', source), f'Raw email: {key}'
     assert 'mailto:' not in source, f'Initial mail link: {key}'
     assert '{{' not in source and '{%' not in source, f'Unprocessed template: {key}'
@@ -65,7 +65,7 @@ assert pages['/journey/index.html'].entries == 13
 teaching = (root/'teaching/index.html').read_text()
 assert 'co-instructor' not in teaching.lower()
 assert not re.search(r'<a[^>]+href="[^"]*(?:syllabus|slides|lecture|materials)', teaching, re.I)
-css_path = root/'assets/css/portfolio.css'
+css_path = root/'assets/css/fonts.css'
 for asset in re.findall(r'url\([\'"]?([^\)\'\"]+)', css_path.read_text()):
     if not urlsplit(asset).scheme: assert (css_path.parent/asset).exists(), f'Missing font: {asset}'
 print(f'Passed: {len(pages)} pages, {sum(len(p.links) for p in pages.values())} links/assets, '

@@ -1,6 +1,13 @@
 ---
-layout: homepage
+layout: default
 title: Page not found
 permalink: /404.html
 ---
-<header class="page-intro"><p class="eyebrow">404</p><h1>That page has moved.</h1><p>You can find my work on the <a href="{{ '/research/' | relative_url }}">Research</a> page, or return to the <a href="{{ '/' | relative_url }}">homepage</a>.</p></header>
+<div class="band-surface page-head">
+  <div class="watermark">{% include track-outline.svg %}</div>
+  <div class="wrap">
+    <span class="label">404</span>
+    <h1 class="ruled">That page has moved.</h1>
+    <p class="lead">You can find my work on the <a href="{{ '/research/' | relative_url }}">Research</a> page, or return to the <a href="{{ '/' | relative_url }}">home page</a>.</p>
+  </div>
+</div>

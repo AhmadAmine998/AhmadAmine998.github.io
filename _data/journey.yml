@@ -4,6 +4,7 @@
   kind: Conference & racing
   title: Intelligent Vehicles Symposium
   location: Detroit, Michigan, USA
+  globe: detroit
   paragraphs:
     - "I joined IV 2026 for autonomous vehicle research and the Roboracer competition, where we hosted 14 teams. Our paper on nonplanar MPC with recursive sparse Gaussian process dynamics also appeared at the symposium."
   image: /assets/img/events/iv-2026.jpg
@@ -20,6 +21,7 @@
   kind: Conference & racing
   title: ICRA 2026
   location: Vienna, Austria
+  globe: vienna
   paragraphs:
     - "I helped organize the Roboracer competition at ICRA, bringing together 200 participants and 30 teams from more than 12 countries."
   image: /assets/img/events/icra-2026.jpg
@@ -33,6 +35,7 @@
   kind: Workshop
   title: MAD-Games at ACC
   location: New Orleans, Louisiana, USA
+  globe: new-orleans
   paragraphs:
     - "I helped with the third Workshop on Multi-Agent Dynamic Games at ACC. The workshop brought together researchers working on game theory, control, and learning for autonomous agents that interact with one another."
   links:
@@ -44,6 +47,7 @@
   kind: Conference & racing
   title: ICRA 2025
   location: Atlanta, Georgia, USA
+  globe: atlanta
   paragraphs:
     - "I helped organize the Roboracer competition in Atlanta, with 26 teams taking part. This ICRA also included our workshop paper on zero-shot context identification for friction estimation."
   image: /assets/img/events/icra-2025.jpg
@@ -60,6 +64,7 @@
   kind: Conference & racing
   title: CDC 2024
   location: Milan, Italy
+  globe: milan
   paragraphs:
     - "I traveled to Milan to help organize the Roboracer competition at the Conference on Decision and Control. Twelve teams took part in the physical racing competition."
   image: /assets/img/events/cdc-2024.jpg
@@ -73,6 +78,7 @@
   kind: Conference & racing
   title: ICRA 2024
   location: Yokohama, Japan
+  globe: yokohama
   paragraphs:
     - "I returned to Yokohama for ICRA, helping organize the Roboracer competition. Our PoseINN paper on visual pose regression and localization was also part of the RoboNeRF workshop."
   links:
@@ -84,6 +90,7 @@
   kind: Milestone
   title: Beginning my PhD at Penn
   location: Philadelphia, Pennsylvania, USA
+  globe: philadelphia
   paragraphs:
     - "After completing my MSE in Robotics, I began my PhD in Electrical and Systems Engineering with Rahul Mangharam. My research focuses on data-driven safe iterative control, with graduation expected in May 2028."
 - id: tier-iv
@@ -92,6 +99,7 @@
   kind: Internship
   title: A summer at TIER IV
   location: Tokyo, Japan
+  globe: tokyo
   paragraphs:
     - "As a controls intern at TIER IV, I worked on steering system identification, nonlinear MPC, and a reformulation of Autoware’s obstacle-avoidance planner to reduce computation time."
 - id: ifac-2023
@@ -100,6 +108,7 @@
   kind: Conference
   title: IFAC World Congress
   location: Yokohama, Japan
+  globe: yokohama
   paragraphs:
     - "During my summer in Japan, I attended the IFAC World Congress. Our paper studied ensemble Gaussian processes for autonomous driving across surfaces with different friction."
   links:
@@ -111,6 +120,7 @@
   kind: Milestone
   title: From Lebanon to Penn
   location: Philadelphia, Pennsylvania, USA
+  globe: philadelphia
   paragraphs:
     - "I moved to Philadelphia for the MSE in Robotics at the University of Pennsylvania. I completed the degree in May 2023, before continuing into the PhD program."
 - id: lebanon-engineering
@@ -119,6 +129,7 @@
   kind: Research & engineering
   title: Robotics and embedded systems
   location: Lebanon
+  globe: lebanon
   paragraphs:
     - "After my undergraduate degree at AUB, I worked as a mechatronics engineer at Band Industries on embedded software and control for Roadie 2 and Roadie 3. I also worked part-time in the Robotics and Automation Lab at AUB with Professor Imad Elhajj on human-robot interaction and culminated in our paper which was presented at IEEE RO-MAN 2023."
 - id: band-internship
@@ -127,6 +138,7 @@
   kind: Internship
   title: Band Industries
   location: Montiverdi, Lebanon
+  globe: lebanon
   paragraphs:
     - "I worked on the Roadie robotic guitar tuners, developing interface software for Roadie 2 and a motor-position controller for Roadie 3."
 - id: berkeley
@@ -135,5 +147,6 @@
   kind: Study abroad
   title: A summer at UC Berkeley
   location: Berkeley, California, USA
+  globe: berkeley
   paragraphs:
     - "While studying at AUB, I spent a summer studying abroad at the University of California, Berkeley."

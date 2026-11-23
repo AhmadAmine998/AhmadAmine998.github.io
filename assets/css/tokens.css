@@ -1,0 +1,151 @@
+/* Design tokens for ahmadamine998.github.io. The palette comes from tokens.json in the Ahmad Amine design system.
+   Pages use the role names (--ground, --surface, --heading, --body, --meta, --link, --rule, --hairline, --mat) and never a hex value.
+   The theme follows prefers-color-scheme unless the toggle in the header has set data-theme on <html>. */
+:root {
+  /* palette */
+  --white: #ffffff;
+  --ink: #111111;
+  --text: #1f1f1f;
+  --gray: #595959;
+  --rule-gray: #d9d9d9;
+  --surface-light: #f4f4f4;
+  --crimson: #c8102e;
+  --wine: #7a1020;
+  --wine-deep: #5c0c18;
+  --wine-light: #f2d3d7;
+  --cedar: #0b4a36;
+  --cedar-tint: #eaf2ee;
+  --data-blue: #004488;
+  --data-yellow: #ddaa33;
+
+  /* type */
+  --font-sans: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-math: "Latin Modern Math", "STIX Two Math", "Cambria Math", serif;
+  --size-display: clamp(2.25rem, 1.4rem + 2.6vw, 3.5rem);
+  --size-h1: clamp(1.875rem, 1.4rem + 1.4vw, 2.5rem);
+  --size-h2: clamp(1.5rem, 1.25rem + 0.8vw, 2rem);
+  --size-h3: 1.25rem;
+  --size-lead: 1.25rem;
+  --size-body: 1.0625rem;
+  --size-small: 0.9375rem;
+  --size-caption: 0.8125rem;
+  --size-nav: 0.9375rem;
+
+  /* spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --gutter: 24px;
+  --page-max: 1280px;
+  --page-pad: clamp(20px, 4vw, 56px);
+
+  /* the double rule and hairlines */
+  --rule-web-red: 1.5px;
+  --rule-web-gap: 3px;
+  --radius-0: 0;
+
+  /* roles, light */
+  color-scheme: light;
+  --ground: var(--white);
+  --surface: var(--surface-light);
+  --card: var(--white);
+  --heading: var(--ink);
+  --body: var(--text);
+  --meta: var(--gray);
+  --link: var(--crimson);
+  --link-hover: var(--cedar);
+  --rule: var(--crimson);
+  --hairline: var(--rule-gray);
+  --mat: var(--white);
+  --panel: var(--cedar-tint);
+  --panel-text: var(--cedar);
+  --accent: var(--crimson);
+  --numeral: var(--heading);
+  --accent-text: var(--accent);
+  --mark-disc: var(--crimson);
+  --mark-engraving: var(--white);
+  --mark-instrument: var(--white);
+  --mark-letter: var(--white);
+  --mark-alif: var(--white);
+  --header-bg: rgba(255, 255, 255, 0.86);
+  --track-edge: var(--ink);
+  --track-lap: var(--crimson);
+  --shadow: 0 1px 0 rgba(17, 17, 17, 0.08);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #171214;
+  --surface: #221c1e;
+  --card: #2a2426;
+  --heading: #f4eef0;
+  --body: #e3dcde;
+  --meta: #c4babd;
+  --link: #f4eef0;
+  --link-underline: #e8435c;
+  --link-hover: #e8435c;
+  --rule: #e8435c;
+  --hairline: #3f3538;
+  --mat: #ece6e8;
+  --panel: #15241d;
+  --panel-text: #cde6d8;
+  --accent: #e8435c;
+  --accent-text: #f0a0ab;
+  --numeral: #f4eef0;
+  --mark-disc: #ffffff;
+  --mark-engraving: #c8102e;
+  --mark-instrument: #111111;
+  --mark-letter: #c8102e;
+  --mark-alif: #0b4a36;
+  --header-bg: rgba(23, 18, 20, 0.86);
+  --track-edge: #f4eef0;
+  --track-lap: #e8435c;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ground: #171214;
+    --surface: #221c1e;
+    --card: #2a2426;
+    --heading: #f4eef0;
+    --body: #e3dcde;
+    --meta: #c4babd;
+    --link: #f4eef0;
+    --link-underline: #e8435c;
+    --link-hover: #e8435c;
+    --rule: #e8435c;
+    --hairline: #3f3538;
+    --mat: #ece6e8;
+    --panel: #15241d;
+    --panel-text: #cde6d8;
+    --accent: #e8435c;
+    --accent-text: #f0a0ab;
+    --numeral: #f4eef0;
+    --mark-disc: #ffffff;
+    --mark-engraving: #c8102e;
+    --mark-instrument: #111111;
+    --mark-letter: #c8102e;
+    --mark-alif: #0b4a36;
+    --header-bg: rgba(23, 18, 20, 0.86);
+    --track-edge: #f4eef0;
+    --track-lap: #e8435c;
+    --shadow: 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+}
+
+/* Apple and WCAG both ask for a check with increased contrast on: the dark theme lifts its text a step */
+@media (prefers-contrast: more) {
+  :root[data-theme="dark"] { --heading: #ffffff; --body: #ece6e8; --meta: #d0c6c9; --hairline: #5a4f53; --accent-text: #f2d3d7; }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --heading: #ffffff; --body: #ece6e8; --meta: #d0c6c9; --hairline: #5a4f53; --accent-text: #f2d3d7; }
+}

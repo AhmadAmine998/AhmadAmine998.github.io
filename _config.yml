@@ -1,8 +1,8 @@
 title: Ahmad Amine
-position: Ph.D. student in Electrical and Systems Engineering
+position: PhD candidate in Electrical and Systems Engineering
 affiliation: University of Pennsylvania
 affiliation_link: https://www.upenn.edu/
-description: Ahmad Amine researches data-driven safe iterative control, model predictive control, and online system identification at the University of Pennsylvania.
+description: Ahmad Amine researches safe learning-based control of autonomous systems, model predictive control, and online system identification at the University of Pennsylvania.
 url: https://ahmadamine998.github.io
 baseurl: ""
 lang: en-US
@@ -11,7 +11,6 @@ cv_link: /assets/files/curriculum_vitae.pdf
 github_link: https://github.com/AhmadAmine998
 linkedin: https://www.linkedin.com/in/ahmadamine/
 avatar: /assets/img/avatar.png
-favicon: /assets/img/favicon.png
 markdown: kramdown
 exclude:
   - Gemfile
@@ -24,3 +23,4 @@ exclude:
   - LICENSE
   - minimal-light.gemspec
   - html_source_file/
+  - tools/

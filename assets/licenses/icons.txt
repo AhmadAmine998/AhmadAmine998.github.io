@@ -1,0 +1,6 @@
+Icons in assets/img/icons.svg
+
+- GitHub, LinkedIn, sun, moon, envelope, arrows, bars, xmark, file-pdf, link, play: Font Awesome Free 6 by @fontawesome, https://fontawesome.com. Icons: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- Google Scholar, arXiv, ORCID: Academicons by James Walsh, https://jpswalsh.github.io/academicons/. Font: SIL Open Font License 1.1. CSS: MIT.
+
+The mark in the header and the favicon are Ahmad Amine's own.

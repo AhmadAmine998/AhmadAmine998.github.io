@@ -1,20 +1,51 @@
 ---
-layout: homepage
+layout: default
 title: Journey
 permalink: /journey/
 description: Conferences, internships, and academic milestones in Lebanon, the United States, Japan, and Europe.
 ---
+<div class="band-surface page-head">
+  <div class="watermark">{% include track-outline.svg %}</div>
+  <div class="wrap">
+    <span class="label">Journey</span>
+    <h1 class="ruled">Conferences, internships, and academic milestones</h1>
+    <p class="lead">A record of the places where I have studied, worked, and attended research events, from Lebanon to Penn and visits to Japan and Europe.</p>
+  </div>
+</div>
 
-<header class="page-intro"><h1>Journey</h1><p class="page-lead">Conferences, internships, and academic milestones</p><p>A record of the places where I have studied, worked, and attended research events, from Lebanon to Penn and visits to Japan and Europe.</p></header>
-
-<ol class="journey-timeline">
-  {% for entry in site.data.journey %}
-  <li class="journey-entry" id="{{ entry.id }}">
-    <p class="item-meta"><time datetime="{{ entry.date_iso }}">{{ entry.date }}</time> · {{ entry.kind }}</p>
-    <h2>{{ entry.title }}</h2><p class="journey-location">{{ entry.location }}</p>
-    {% for paragraph in entry.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
-    {% if entry.image %}<figure class="event-photo"><img src="{{ entry.image | relative_url }}" alt="{{ entry.alt | escape }}" width="{{ entry.width }}" height="{{ entry.height }}" loading="lazy"><figcaption>{{ entry.caption }}{% if entry.credit %} <span class="photo-credit">Photo: {{ entry.credit }}{% if entry.credit_url %} · <a href="{{ entry.credit_url }}">Source</a>{% endif %}.</span>{% endif %}</figcaption></figure>{% endif %}
-    {% if entry.links %}<div class="entry-links">{% for link in entry.links %}<a href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }} <span aria-hidden="true">↗</span></a>{% endfor %}</div>{% endif %}
-  </li>
-  {% endfor %}
-</ol>
+<section class="band" aria-label="Timeline">
+  <div class="wrap journey-layout">
+    <ol class="timeline">
+      {% assign previous_year = "" %}
+      {% for entry in site.data.journey %}
+      {% assign entry_year = entry.date_iso | slice: 0, 4 %}
+      {% if entry_year != previous_year %}<li class="tl-year" aria-hidden="true"><span>{{ entry_year }}</span></li>{% endif %}
+      {% assign previous_year = entry_year %}
+      <li class="tl-item journey-entry" id="{{ entry.id }}" data-globe="{{ entry.globe }}" data-location="{{ entry.location | escape }}" data-date="{{ entry.date | escape }}">
+        <div class="tl-when"><time datetime="{{ entry.date_iso }}">{{ entry.date }}</time>{{ entry.kind }}<br>{{ entry.location }}</div>
+        <div class="tl-body">
+          <h2 style="font-size:var(--size-h3)">{{ entry.title }}</h2>
+          {% for paragraph in entry.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+          {% if entry.links %}<p class="linkrow">{% for link in entry.links %}{% if link.url contains '://' %}<a href="{{ link.url }}"><svg class="icon"><use href="#icon-external"/></svg>{{ link.label }}</a>{% else %}<a href="{{ link.url | relative_url }}"><svg class="icon"><use href="#icon-link"/></svg>{{ link.label }}</a>{% endif %}{% endfor %}</p>{% endif %}
+          {% if entry.image %}<figure><img src="{{ entry.image | relative_url }}" alt="{{ entry.alt | escape }}" width="{{ entry.width }}" height="{{ entry.height }}" loading="lazy"><figcaption>{{ entry.caption }}{% if entry.credit %} Photo: {{ entry.credit }}{% if entry.credit_url %}, <a href="{{ entry.credit_url }}">source</a>{% endif %}.{% endif %}</figcaption></figure>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+    <aside class="globe-aside" aria-label="Where each entry took place">
+      <div class="globe-stack">
+        <div class="globe-frame" data-globe="detroit">{% include globe/detroit.svg %}</div>
+        <div class="globe-frame" data-globe="vienna">{% include globe/vienna.svg %}</div>
+        <div class="globe-frame" data-globe="new-orleans">{% include globe/new-orleans.svg %}</div>
+        <div class="globe-frame" data-globe="atlanta">{% include globe/atlanta.svg %}</div>
+        <div class="globe-frame" data-globe="milan">{% include globe/milan.svg %}</div>
+        <div class="globe-frame" data-globe="yokohama">{% include globe/yokohama.svg %}</div>
+        <div class="globe-frame" data-globe="philadelphia">{% include globe/philadelphia.svg %}</div>
+        <div class="globe-frame" data-globe="tokyo">{% include globe/tokyo.svg %}</div>
+        <div class="globe-frame" data-globe="lebanon">{% include globe/lebanon.svg %}</div>
+        <div class="globe-frame" data-globe="berkeley">{% include globe/berkeley.svg %}</div>
+      </div>
+      <p class="globe-caption"><span class="globe-place">Detroit, Michigan, USA</span><span class="globe-date">June 22–25, 2026</span></p>
+    </aside>
+  </div>
+</section>

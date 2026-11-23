@@ -1,28 +1,40 @@
 ---
-layout: homepage
+layout: default
 title: Teaching
 permalink: /teaching/
-description: Ahmad Amine’s teaching in control, autonomous racing, robotics, electronics, and programming at Penn and the American University of Beirut.
+description: Ahmad Amine's teaching in control, autonomous racing, robotics, electronics, and programming at Penn and the American University of Beirut.
 ---
-
-<header class="page-intro"><h1>Teaching</h1><p class="page-lead">Control, robotics, electronics, and programming</p><p>I have given lectures on optimal control and learning and have served as a TA for robotics, electronics and programming courses including labs and recitations. The courses below are grouped by institution, with my role and teaching semesters listed for each.</p></header>
+<div class="band-surface page-head">
+  <div class="watermark">{% include track-outline.svg %}</div>
+  <div class="wrap">
+    <span class="label">Teaching</span>
+    <h1 class="ruled">Control, robotics, electronics, and programming</h1>
+    <p class="lead">I have given lectures on optimal control and learning and have served as a teaching assistant for robotics, electronics and programming courses, including labs and recitations. The courses are grouped by institution, with my role and the semesters for each.</p>
+  </div>
+</div>
 
 {% for university in site.data.teaching %}
-<section id="{{ university.id }}" class="section institution" aria-labelledby="{{ university.id }}-heading">
-  <p class="eyebrow">{{ university.location }}</p><h2 id="{{ university.id }}-heading">{{ university.institution }}</h2>
-  <p>{{ university.introduction }}</p>
-  {% for course in university.courses %}
-  <article class="course">
-    <p class="item-meta">{{ course.code }} · {{ course.role }}</p><h3>{{ course.title }}</h3>
-    <p class="semester">{{ course.semesters }}</p><p>{{ course.description }}</p>
-    {% if course.additional %}<p>{{ course.additional }}</p>{% endif %}
-    {% if course.image %}
-    <figure class="course-photo">
-      <img src="{{ course.image | relative_url }}" alt="{{ course.image_alt | escape }}" width="{{ course.image_width }}" height="{{ course.image_height }}" loading="lazy" decoding="async">
-      <figcaption>{{ course.image_caption | escape }}</figcaption>
-    </figure>
-    {% endif %}
-  </article>
-  {% endfor %}
+<section id="{{ university.id }}" class="band" aria-labelledby="{{ university.id }}-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="label">{{ university.location }}</span><h2 id="{{ university.id }}-heading">{{ university.institution }}</h2><p class="lead">{{ university.introduction }}</p></div>
+    </div>
+    {% for course in university.courses %}
+    <article class="course">
+      <div class="course-meta"><strong>{{ course.code }}</strong><br>{{ course.role }}<br>{{ course.semesters }}</div>
+      <div class="course-body">
+        <h3>{{ course.title }}</h3>
+        <p>{{ course.description }}</p>
+        {% if course.additional %}<p>{{ course.additional }}</p>{% endif %}
+        {% if course.image %}
+        <figure>
+          <img src="{{ course.image | relative_url }}" alt="{{ course.image_alt | escape }}" width="{{ course.image_width }}" height="{{ course.image_height }}" loading="lazy" decoding="async">
+          <figcaption>{{ course.image_caption | escape }}</figcaption>
+        </figure>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
 </section>
 {% endfor %}
