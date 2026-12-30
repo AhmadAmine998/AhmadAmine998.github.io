@@ -73,7 +73,7 @@ h3 { font-size: var(--size-h3); line-height: 1.3; }
 .site-header.scrolled { border-bottom-color: var(--hairline); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); height: 68px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; color: var(--heading); text-decoration: none; font-size: 1.25rem; font-weight: 500; letter-spacing: -0.01em; line-height: 1; }
-.brand .mark { width: 30px; height: 30px; }
+.brand .mark { width: 30px; height: 30px; flex: none; }
 .site-nav { display: none; align-items: center; gap: var(--space-2); }
 .site-nav a { position: relative; display: inline-block; padding: 10px 12px; font-size: var(--size-nav); font-weight: 500; color: var(--meta); text-decoration: none; transition: color 0.15s; }
 .site-nav a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 4px; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.2s; }
@@ -100,7 +100,8 @@ html:not(.js) .theme-toggle { display: none; }
 .menu-panel a { padding: 10px 14px; font-weight: 500; color: var(--heading); text-decoration: none; }
 .menu-panel a:hover, .menu-panel a[aria-current="page"] { background: var(--surface); color: var(--accent); }
 @media (max-width: 479px) { .header-actions .icon-link { display: none; } }
-@media (min-width: 900px) { .site-nav { display: flex; } .menu { display: none; } .header-actions .btn { display: inline-flex; } }
+/* the row of mark, name, five links, icons, toggle and CV button needs 931 px of content width, which the page has from a 1024 px window */
+@media (min-width: 1024px) { .site-nav { display: flex; } .menu { display: none; } .header-actions .btn { display: inline-flex; } }
 
 /* ---- hero: one wine field, the circuit drawn in white bleeding off the right edge */
 .hero { position: relative; overflow: hidden; background: var(--wine); color: var(--white); }
@@ -169,6 +170,17 @@ html:not(.js) .theme-toggle { display: none; }
 /* dark theme: photographs and white figure mats sit a step below full brightness */
 :root[data-theme="dark"] .photo-frame img, :root[data-theme="dark"] .card-media img, :root[data-theme="dark"] .bleed img, :root[data-theme="dark"] .figure-frame img, :root[data-theme="dark"] .course img { filter: brightness(0.9); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .photo-frame img, :root:not([data-theme="light"]) .card-media img, :root:not([data-theme="light"]) .bleed img, :root:not([data-theme="light"]) .figure-frame img, :root:not([data-theme="light"]) .course img { filter: brightness(0.9); } }
+
+/* ---- about band: the portrait beside a short introduction, under the logo band on the home page */
+.about-grid { display: grid; gap: var(--space-8); grid-template-columns: 1fr; align-items: center; }
+.about-portrait { margin: 0; width: min(64vw, 260px); border: 1px solid var(--hairline); overflow: hidden; }
+.about-portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.about-text .label { display: block; margin-bottom: var(--space-2); }
+.about-text .linkrow { margin-top: var(--space-6); }
+@media (min-width: 900px) {
+  .about-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-16); }
+  .about-portrait { width: 100%; max-width: 360px; }
+}
 
 /* ---- cards */
 .card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--hairline); text-decoration: none; color: inherit; transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; }
