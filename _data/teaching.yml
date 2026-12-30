@@ -13,7 +13,7 @@
       image_width: 2048
       image_height: 1365
       image_alt: "Autonomous racing students and instructors holding 1/10-scale cars beside a track with yellow barriers."
-      image_caption: "Students and instructors with their cars in Penn’s autonomous racing course, ESE 6150."
+      image_caption: "Students and instructors with their cars in Penn's autonomous racing course, ESE 6150."
     - code: ESE 5000
       title: Linear Systems
       role: Teaching Assistant
@@ -23,7 +23,7 @@
       title: Introduction to Robotics
       role: Teaching Assistant
       semesters: "Fall 2023 · Spring 2023 · Spring 2022"
-      description: "I served as a teaching assistant across three semesters. I developed an AprilTag vision system for the course’s Franka Panda arms and implemented emulated cameras in Gazebo for the corresponding simulation environment."
+      description: "I served as a teaching assistant across three semesters. I developed an AprilTag vision system for the course's Franka Panda arms and implemented emulated cameras in Gazebo for the corresponding simulation environment."
       image: /assets/img/teaching/meam-5200.png
       image_width: 2048
       image_height: 1071

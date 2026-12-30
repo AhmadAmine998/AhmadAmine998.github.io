@@ -1,12 +1,12 @@
 - id: iv-2026
-  date: June 22–25, 2026
+  date: June 22-25, 2026
   date_iso: '2026-06-22'
   kind: Conference & racing
   title: Intelligent Vehicles Symposium
   location: Detroit, Michigan, USA
   globe: detroit
   paragraphs:
-    - "I joined IV 2026 for autonomous vehicle research and the Roboracer competition, where we hosted 14 teams. Our paper on nonplanar MPC with recursive sparse Gaussian process dynamics also appeared at the symposium."
+    - "I attended IV 2026 to present our paper on nonplanar MPC with recursive sparse Gaussian process dynamics. I also organized the 28th Roboracer autonomous racing competition, where we hosted 14 teams."
   image: /assets/img/events/iv-2026.jpg
   width: 1280
   height: 514
@@ -16,7 +16,7 @@
     - label: Nonplanar MPC paper
       url: /research/#nonplanar
 - id: icra-2026
-  date: June 1–5, 2026
+  date: June 1-5, 2026
   date_iso: '2026-06-01'
   kind: Conference & racing
   title: ICRA 2026
@@ -42,7 +42,7 @@
     - label: Workshop
       url: https://acc26-madgames.roboracer.ai/
 - id: icra-2025
-  date: May 19–23, 2025
+  date: May 19-23, 2025
   date_iso: '2025-05-19'
   kind: Conference & racing
   title: ICRA 2025
@@ -59,7 +59,7 @@
     - label: Friction-estimation paper
       url: /research/#friction-estimation
 - id: cdc-2024
-  date: December 16–19, 2024
+  date: December 16-19, 2024
   date_iso: '2024-12-16'
   kind: Conference & racing
   title: CDC 2024
@@ -73,7 +73,7 @@
   alt: Roboracer participants gathered behind the orange track barriers, with autonomous cars in the foreground, at CDC 2024.
   caption: The Roboracer group photo at CDC 2024 in Milan.
 - id: icra-2024
-  date: May 13–17, 2024
+  date: May 13-17, 2024
   date_iso: '2024-05-13'
   kind: Conference & racing
   title: ICRA 2024
@@ -94,16 +94,16 @@
   paragraphs:
     - "After completing my MSE in Robotics, I began my PhD in Electrical and Systems Engineering with Rahul Mangharam. My research focuses on data-driven safe iterative control, with graduation expected in May 2028."
 - id: tier-iv
-  date: July–August 2023
+  date: July-August 2023
   date_iso: '2023-07'
   kind: Internship
   title: A summer at TIER IV
   location: Tokyo, Japan
   globe: tokyo
   paragraphs:
-    - "As a controls intern at TIER IV, I worked on steering system identification, nonlinear MPC, and a reformulation of Autoware’s obstacle-avoidance planner to reduce computation time."
+    - "As a controls intern at TIER IV, I worked on steering system identification, nonlinear MPC, and a reformulation of Autoware's obstacle-avoidance planner to reduce computation time."
 - id: ifac-2023
-  date: July 9–14, 2023
+  date: July 9-14, 2023
   date_iso: '2023-07-09'
   kind: Conference
   title: IFAC World Congress
@@ -122,9 +122,9 @@
   location: Philadelphia, Pennsylvania, USA
   globe: philadelphia
   paragraphs:
-    - "I moved to Philadelphia for the MSE in Robotics at the University of Pennsylvania. I completed the degree in May 2023, before continuing into the PhD program."
+    - "I moved to Philadelphia for an MSE in Robotics at the University of Pennsylvania. I completed the degree in May 2023, before continuing into the PhD program."
 - id: lebanon-engineering
-  date: June 2020–August 2021
+  date: June 2020-August 2021
   date_iso: '2020-06'
   kind: Research & engineering
   title: Robotics and embedded systems
@@ -133,7 +133,7 @@
   paragraphs:
     - "After my undergraduate degree at AUB, I worked as a mechatronics engineer at Band Industries on embedded software and control for Roadie 2 and Roadie 3. I also worked part-time in the Robotics and Automation Lab at AUB with Professor Imad Elhajj on human-robot interaction and culminated in our paper which was presented at IEEE RO-MAN 2023."
 - id: band-internship
-  date: June–August 2019
+  date: June-August 2019
   date_iso: '2019-06'
   kind: Internship
   title: Band Industries
